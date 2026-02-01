@@ -1,0 +1,19 @@
+{
+	"name": "create-export",
+	"version": "0.0.1",
+	"bin": {
+		"create-export": "dist/main.js"
+	},
+	"scripts": {
+		"build": "esbuild src/main.js --bundle --minify --outdir=dist --platform=node",
+		"export": "echo \"wohoo\""
+	},
+	"dependencies": {
+		"@clack/prompts": "^1.0.0",
+		"minimist": "^1.2.8",
+		"picocolors": "^1.1.1"
+	},
+	"devDependencies": {
+		"esbuild": "^0.27.2"
+	}
+}

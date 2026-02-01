@@ -1,0 +1,14 @@
+{
+	"name": "export-app",
+	"main": "src/main.js",	
+	"exports": "./src/mod.js",
+
+	"scripts": {
+		"dev": "export-cli dev",
+		"export": "export-cli export"
+	},
+
+	"devDependencies": {
+		"export-cli": "^0.0.1"
+	}
+}
